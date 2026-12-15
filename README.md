@@ -35,7 +35,7 @@ Total: **8,083** lines of code across **25** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,340 · **Forks**: 64 · **Open issues**: 43 · **Contributors**: 11
+- **Stars**: 2,340 · **Forks**: 65 · **Open issues**: 43 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **8,083** lines of code across **25** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-17 | 1 | 1 | 1 | 0 | 10 | 2 |
-| 360d | 2025-12-19 | 3 | 11 | 8 | 16 | 27 | 42 |
-| last720d | 2024-12-24 | 3 | 11 | 8 | 16 | 27 | 45 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-18 | 1 | 1 | 1 | 0 | 10 | 2 |
+| 360d | 2025-12-20 | 3 | 11 | 8 | 16 | 27 | 42 |
+| last720d | 2024-12-25 | 3 | 11 | 8 | 16 | 27 | 45 |
 
 ## Release assets
 
@@ -66,14 +66,6 @@ Total: **8,083** lines of code across **25** files in the top 5 languages.
 | [sheets_Windows_i386.zip](https://github.com/maaslalani/sheets/releases/download/v0.3.0/sheets_Windows_i386.zip) | 1.5 MiB | `native/win/x64` |
 | [sheets_Windows_x86_64.zip](https://github.com/maaslalani/sheets/releases/download/v0.3.0/sheets_Windows_x86_64.zip) | 1.5 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/sheets). **4** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.3.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for sheets lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sheets` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +75,4 @@ Install metadata for sheets lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:30:24Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:43:30Z._
